@@ -3,8 +3,8 @@
 //
 // Deterministic: no clock, no randomness, no network, no input files.
 // The text is fixed at authoring time; the price level in it was checked
-// once against CoinGecko during the build (BTC near $47,000 on 8 Dec 2026)
-// and is dated in the text itself.
+// once against CoinGecko during the build (BTC near $47,000 on 8 Dec 2026,
+// fetched 01:27 UTC) and is dated in the text itself.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
